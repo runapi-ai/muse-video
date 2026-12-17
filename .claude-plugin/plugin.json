@@ -3,8 +3,6 @@
   "version": "0.2.0",
   "description": "RunAPI Muse Video skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
   "skills": [
-    {
-      "path": "skills/muse-video/SKILL.md"
-    }
+    "./skills/muse-video"
   ]
 }
